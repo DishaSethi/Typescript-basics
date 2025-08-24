@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src",          // all TS files live here
+    "outDir": "./dist",          // compiled JS goes here
+
+    // Environment Settings
+    "module": "esnext",          // modern ES module syntax
+    "target": "esnext",
+    "types": [],
+
+    // Other Outputs
+    "sourceMap": false,          // no .map files
+    "declaration": false,        // no .d.ts files
+    "declarationMap": false,     // no declaration maps
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Recommended Options
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+
+    // Emit top-level code
+    "isolatedModules": false,
+    "noUncheckedSideEffectImports": false,
+
+    "moduleDetection": "force",
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*.ts"],    // include all TS files in src
+  "exclude": ["node_modules", "dist"]
+}
